@@ -1,19 +1,35 @@
-📦 What is BS Hacked Crate?
-Bastardos Hacked Crate (BSHC) is a premium dynamic event mod for DayZ Standalone. It introduces high-value, electronically secured loot crates that require players to initiate a hacking sequence.
+# Welcome to the Bastardos Hacked Crate (BSHC) Wiki
 
-During the hack, the server challenges players by spawning AI waves (Zombies/Animals) and alerting other players via map markers and global notifications, driving intense PvP and PvE encounters.
+**Bastardos Hacked Crate** is a premium event mod for DayZ Standalone that introduces a "Hackable Crate" mechanic similar to Rust. Players must locate crates, initiate a hacking sequence, defend the area from AI waves during the countdown, and finally loot the unlocked crate.
 
-✨ Key Features
-1. Hybrid Systems: Supports both Static (fixed zones) and Dynamic (random locations) events.
+## 🌟 Key Features
+* **Hybrid Event System:** Supports both **Static** (fixed location) and **Dynamic** (random location) spawning events.
+* **Interactive Hacking:** Requires player interaction to start a real-time countdown. Visual indicators on the crate show the remaining time.
+* **Advanced AI Integration:**
+    * Spawn zombies/animals when the crate spawns.
+    * Trigger defensive AI waves during the hack.
+    * **Expansion AI Support:** Assign specific loadouts to AI guardians directly from the config.
+* **Map Integration:** Native support for:
+    * **DayZ Expansion Map** (2D/3D markers).
+    * **BasicMap**.
+    * **LBmaster Advanced Groups**.
+    * *Real-time updates:* Markers change to show "Hacking... X%" or "Unlocked".
+* **Robust Loot System:** Custom weighted loot pools with recursive attachments, quantity control, and item health settings. Alternatively, supports **LBmaster** loot presets.
+* **Admin Tools:** Live reload command (`!hcreload`) and detailed server-side logging for debugging.
 
-2. Real-Time Hacking: Configurable countdown timer visualized on the crate itself.
+## 📦 Requirements
+* **CF (Community Framework)**
+* *(Optional)* DayZ Expansion (for AI loadouts and Markers).
+* *(Optional)* BasicMap (for markers).
+* *(Optional)* ExpansionMap (for markers).
+* *(Optional)* LBAdvancedGroup (for markers).
 
-3. PvE Defense: Initial AI spawns and periodic AI Waves during the hack.
+---
+## 🚀 Quick Start
+1.  Install the mod on your server and client.
+2.  Start the server once to generate the default configuration files in:
+    `$profile:Bastardo_HC/`
+3.  Edit the JSON files to customize your event.
+4.  Add your Steam64ID to `admins.txt` inside the config folder to use admin commands.
 
-4. Advanced Loot System (V4): Total control over item quality, quantity, recursive attachments, and multi-spawns.
-
-5. Map Markers: Native integration with Expansion Navigation and LBMaster Advanced Groups.
-
-6. Modded Map Support: AI spawns respect height (perfect for Oil Rigs, Namalsk, floating structures).
-
-7. Performance: "Global Hard Limit" system to control server performance.
+Explore the sidebar to learn more about configuration!
