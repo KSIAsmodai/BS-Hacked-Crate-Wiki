@@ -1,6 +1,6 @@
 # Welcome to the Bastardos Hacked Crate (BSHC) Wiki
 
-**Bastardos Hacked Crate** is a premium event mod for DayZ Standalone that introduces a "Hackable Crate" mechanic similar to Rust. Players must locate crates, initiate a hacking sequence, defend the area from AI waves during the countdown, and finally loot the unlocked crate.
+**Bastardos Hacked Crate** is a premium event mod for DayZ that introduces a "Hackable Crate" mechanic similar to Rust. Players must locate crates, initiate a hacking sequence, defend the area from AI waves during the countdown, and finally loot the unlocked crate.
 
 ## 🌟 Key Features
 * **Hybrid Event System:** Supports both **Static** (fixed location) and **Dynamic** (random location) spawning events.
